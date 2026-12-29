@@ -1,19 +1,30 @@
-# React + Vite
+# ExpenseTracker – Personal Finance Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, local-first personal finance app built with React and Vite.
+Track income and expenses, set budgets and see where your money goes.
+All data stays in your browser.
 
-Currently, two official plugins are available:
+**Live demo:** https://your-app.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Dashboard](docs/dashboard.png)
 
-## React Compiler
+## Features
+- Multiple local profiles with a personalised greeting and currency
+- Dashboard: summary cards, income vs expense chart, spending breakdown, insights
+- Transactions: add/edit in a modal, search, filter, sort, pagination, custom categories
+- Budgets: one total or per category, progress bars and warnings
+- Analytics: monthly and yearly trends, category analysis, savings rate
+- Settings: currency, theme, JSON/CSV export and import, reset
+- Dark mode, responsive layout, keyboard and screen-reader friendly
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
+React 19, Vite, JavaScript (ES modules), CSS custom properties, Lucide icons, LocalStorage
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+```bash
+npm install
+npm run dev
+```
 
 ## Data & architecture
 
