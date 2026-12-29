@@ -4,9 +4,6 @@ A responsive, local-first personal finance app built with React and Vite.
 Track income and expenses, set budgets and see where your money goes.
 All data stays in your browser.
 
-**Live demo:** https://your-app.vercel.app
-
-![Dashboard](docs/dashboard.png)
 
 ## Features
 - Multiple local profiles with a personalised greeting and currency
