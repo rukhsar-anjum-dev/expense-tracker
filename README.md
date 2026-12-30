@@ -5,6 +5,7 @@ Track income and expenses, set budgets and see where your money goes.
 All data stays in your browser.
 
 
+
 ## Features
 - Multiple local profiles with a personalised greeting and currency
 - Dashboard: summary cards, income vs expense chart, spending breakdown, insights
